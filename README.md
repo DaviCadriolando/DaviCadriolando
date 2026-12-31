@@ -1,60 +1,62 @@
-<div align="center">
 
-# DaviCadriolando
+# Davi Rodrigues
 
-**Perfil técnico, automação e monitoramento — métricas geradas automaticamente via GitHub GraphQL API.**
+### Desenvolvedor em formação | Análise e Desenvolvimento de Sistemas
 
-[![Python](https://img.shields.io/badge/Python-3.11+-10b981?style=flat-square&logo=python&logoColor=white)](#)
-[![SVG Metrics](https://img.shields.io/badge/SVG-Dynamic%20Pipeline-0d1117?style=flat-square&color=047857)](#)
-[![Status](https://img.shields.io/badge/Profile-Active-6ee7b7?style=flat-square&color=064e3b)](#)
+Olá! Sou estudante de Análise e Desenvolvimento de Sistemas, interessado em desenvolvimento de software, automação, Linux e cibersegurança.
 
-</div>
+Utilizo este espaço para desenvolver projetos práticos, aplicar conhecimentos adquiridos nos estudos e construir soluções tecnológicas.
+
+## Sobre mim
+
+- 🎓 Estudante de Análise e Desenvolvimento de Sistemas.
+- 💻 Interesse em desenvolvimento de software.
+- 🐧 Estudos em Linux, redes e administração de sistemas.
+- 🔐 Interesse em cibersegurança e infraestrutura.
+- 🚀 Aprendizado contínuo por meio de projetos práticos.
+
+## Tecnologias e conhecimentos
+
+| Área | Tecnologias |
+|---|---|
+| Programação | Python, Java, C |
+| Desenvolvimento Web | HTML, CSS, JavaScript |
+| Sistemas Operacionais | Linux, Windows |
+| Automação | Bash Script |
+| Banco de Dados | SQL |
+| Versionamento | Git e GitHub |
+| Segurança | Fundamentos de redes e cibersegurança |
+
+## Projeto em destaque
+
+### Linux Backup Script
+
+Script de automação desenvolvido em Bash para realizar backups em ambientes Linux.
+
+**Objetivos do projeto:**
+- Automatizar tarefas de backup.
+- Praticar programação Shell Script.
+- Trabalhar com comandos e diretórios Linux.
+- Desenvolver conhecimentos em administração de sistemas.
+
+🔗 [Acessar repositório](https://github.com/DaviCadriolando/linux-backup-script)
+
+## Objetivos profissionais
+
+Busco desenvolver minhas habilidades em tecnologia, aprofundando conhecimentos em programação, infraestrutura, automação e cibersegurança.
+
+Tenho interesse em oportunidades de estágio e trabalho nas áreas de:
+
+- Desenvolvimento de software.
+- Suporte técnico e infraestrutura.
+- Administração de sistemas Linux.
+- Cibersegurança.
+
+## Contato
+
+- GitHub: [@DaviCadriolando](https://github.com/DaviCadriolando)
+- LinkedIn: [Davi Rodrigues](https://www.linkedin.com/in/davi-cariolano-86aa87287/)
 
 ---
 
-## Visão geral de atividade
-
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <img src="assets/calendario.svg" alt="Atividade nos últimos 12 meses" width="100%" />
-    </td>
-    <td width="50%" valign="top">
-      <img src="assets/mensal.svg" alt="Contribuições por mês" width="100%" />
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <img src="assets/linguagens.svg" alt="Linguagens mais usadas" width="100%" />
-    </td>
-    <td width="50%" valign="top">
-      <img src="assets/evolucao.svg" alt="Evolução dos repositórios" width="100%" />
-    </td>
-  </tr>
-</table>
-
----
-
-## Projetos em destaque
-
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <a href="https://github.com/DaviCadriolando/BlueWatch">
-        <img src="assets/bluewatch.svg" alt="BlueWatch" width="100%" />
-      </a>
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://github.com/DaviCadriolando/linux-backup-script">
-        <img src="assets/backup.svg" alt="linux-backup-script" width="100%" />
-      </a>
-    </td>
-  </tr>
-</table>
-
----
-
-## Estrutura do repositório
-
-- `assets/*.svg` — Gráficos e cards gerados automaticamente.
-- `.github/workflows/` — Automação agendada para atualizar os SVGs.
+*Transformando conhecimento em projetos e evolução profissional.*
