@@ -1,52 +1,53 @@
 <div align="center">
 
-# Davi Rodrigues dos Santos Cariolano
+<h1>Davi Rodrigues dos Santos Cariolano</h1>
 
-### Segurança da Informação · Back-end Java · Linux
+<h3>Cybersecurity · Java Backend · Linux · Python</h3>
 
-*Em busca do primeiro estágio em TI*
+<p>Estudante de Análise e Desenvolvimento de Sistemas na Universidade Católica de Brasília (UCB).<br>
+Em busca da primeira oportunidade profissional em Tecnologia da Informação.</p>
 
-</div>
+<p><sub>Computer Systems student seeking a first IT opportunity, focused on security and back-end.</sub></p>
 
----
-
-## 👨‍💻 Sobre mim
-
-Estudante de **Análise e Desenvolvimento de Sistemas** na Universidade Católica de Brasília (UCB), com foco em **Segurança da Informação**. Busco meu primeiro estágio em TI e tenho como objetivo atuar com ethical hacking e engenharia de software.
-
-## 🛠️ Tecnologias
-
-<div align="center">
-
-![Java](https://img.shields.io/badge/Java-14532d?style=for-the-badge&logo=openjdk&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-14532d?style=for-the-badge&logo=javascript&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-14532d?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-14532d?style=for-the-badge&logo=css3&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-14532d?style=for-the-badge&logo=mysql&logoColor=white)
-
-![Git](https://img.shields.io/badge/Git-14532d?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-14532d?style=for-the-badge&logo=github&logoColor=white)
-![Eclipse](https://img.shields.io/badge/Eclipse-14532d?style=for-the-badge&logo=eclipseide&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS_Code-14532d?style=for-the-badge&logo=vscodium&logoColor=white)
+<a href="https://github.com/DaviCadriolando"><img src="https://img.shields.io/badge/GitHub-064e3b?style=flat-square&logo=github&logoColor=white" alt="GitHub"></a>
+<a href="https://www.linkedin.com/in/davi-cariolano-86aa87287/"><img src="https://img.shields.io/badge/LinkedIn-064e3b?style=flat-square&logoColor=white" alt="LinkedIn"></a>
 
 </div>
 
-## 📚 Estudando agora
+## Projetos
 
-| Área | Foco |
-|---|---|
-| **Cybersecurity** | Redes, CTF e exploração de vulnerabilidades |
-| **Linux / Kali** | Linha de comando, administração e ferramentas de pentest |
-| **Back-end Java** | APIs REST, Spring Boot e boas práticas |
-| **Python** | Automação, scripts e análise de dados |
-| **Machine Learning** | Algoritmos, modelos e dados |
+<img src="./assets/bluewatch.svg" width="100%" alt="BlueWatch, projeto de monitoramento de redes, em desenvolvimento">
 
-## 📫 Contato
+<a href="https://github.com/DaviCadriolando/linux-backup-script"><img src="./assets/backup.svg" width="100%" alt="Linux Backup Script, concluído"></a>
 
-[![GitHub](https://img.shields.io/badge/GitHub-14532d?style=for-the-badge&logo=github&logoColor=white)](https://github.com/TrevoCode)
+<p align="center"><a href="https://github.com/DaviCadriolando/linux-backup-script">Ver o código do Linux Backup Script</a></p>
 
-<!-- LinkedIn: troque SEU-USUARIO e tire este comentário
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-14532d?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/SEU-USUARIO)
--->
+## Tecnologias
 
-</div>
+<p align="center">
+<img src="https://img.shields.io/badge/Java-064e3b?style=flat-square&logo=openjdk&logoColor=white" alt="Java">
+<img src="https://img.shields.io/badge/Python-064e3b?style=flat-square&logo=python&logoColor=white" alt="Python">
+<img src="https://img.shields.io/badge/JavaScript-064e3b?style=flat-square&logo=javascript&logoColor=white" alt="JavaScript">
+<img src="https://img.shields.io/badge/HTML5-064e3b?style=flat-square&logo=html5&logoColor=white" alt="HTML5">
+<img src="https://img.shields.io/badge/CSS3-064e3b?style=flat-square&logo=css3&logoColor=white" alt="CSS3">
+<img src="https://img.shields.io/badge/SQL-064e3b?style=flat-square&logo=mysql&logoColor=white" alt="SQL">
+<img src="https://img.shields.io/badge/Git-064e3b?style=flat-square&logo=git&logoColor=white" alt="Git">
+<img src="https://img.shields.io/badge/GitHub-064e3b?style=flat-square&logo=github&logoColor=white" alt="GitHub">
+<img src="https://img.shields.io/badge/Linux-064e3b?style=flat-square&logo=linux&logoColor=white" alt="Linux">
+</p>
+
+## GitHub em números
+
+<img src="./assets/linguagens.svg" width="100%" alt="Distribuição de linguagens nos repositórios públicos">
+
+<img src="./assets/mensal.svg" width="100%" alt="Contribuições de janeiro a dezembro">
+
+<img src="./assets/calendario.svg" width="100%" alt="Calendário de contribuições dos últimos 12 meses">
+
+<img src="./assets/evolucao.svg" width="100%" alt="Evolução e atividade recente dos repositórios">
+
+<p align="center"><sub>Gráficos gerados uma vez por dia com a API oficial do GitHub.</sub></p>
+
+## Objetivos
+
+Meus interesses são cibersegurança, ethical hacking, segurança de aplicações, engenharia de software, inteligência artificial e automação com Python. No longo prazo, quero desenvolver minhas próprias tecnologias e trabalhar com IA e segurança de sistemas.
