@@ -1,61 +1,61 @@
+# Olá, eu sou o Davi Rodrigues 👋
 
-# Davi Rodrigues
+**Estudante de Análise e Desenvolvimento de Sistemas | Foco em Engenharia de IA & Cibersegurança**
 
-### Desenvolvedor em formação | Análise e Desenvolvimento de Sistemas
+Sou estudante de Análise e Desenvolvimento de Sistemas (ADS) com interesse prático em desenvolvimento de software, automação, administração de sistemas Linux, cibersegurança (SOC/Pentest) e Engenharia de Inteligência Artificial.
 
-Olá! Sou estudante de Análise e Desenvolvimento de Sistemas, interessado em desenvolvimento de software, automação, Linux e cibersegurança.
+Utilizo este espaço para documentar minha evolução técnica, desenvolver projetos práticos e construir soluções que unem automação, segurança e sistemas inteligentes.
 
-Utilizo este espaço para desenvolver projetos práticos, aplicar conhecimentos adquiridos nos estudos e construir soluções tecnológicas.
+---
 
-## Sobre mim
+### 👨‍💻 Sobre mim
 
-- 🎓 Estudante de Análise e Desenvolvimento de Sistemas.
-- 💻 Interesse em desenvolvimento de software.
-- 🐧 Estudos em Linux, redes e administração de sistemas.
-- 🔐 Interesse em cibersegurança e infraestrutura.
-- 🚀 Aprendizado contínuo por meio de projetos práticos.
+* 🎓 Graduando em **Análise e Desenvolvimento de Sistemas**.
+* 🤖 Estudando **Engenharia de IA e Agentes Autônomos** com Python.
+* 🛡️ Foco em **Cibersegurança (SOC e Pentest)**, redes e defesa de sistemas.
+* 🐧 Experiência prática com **Linux**, Shell Script e automação de tarefas.
+* 🚀 Aprendizado contínuo por meio de laboratórios e projetos reais.
 
-## Tecnologias e conhecimentos
+---
 
-| Área | Tecnologias |
-|---|---|
-| Programação | Python, Java, C |
-| Desenvolvimento Web | HTML, CSS, JavaScript |
-| Sistemas Operacionais | Linux, Windows |
-| Automação | Bash Script |
-| Banco de Dados | SQL |
-| Versionamento | Git e GitHub |
-| Segurança | Fundamentos de redes e cibersegurança |
+### 🛠️ Tecnologias e Conhecimentos
 
-## Projeto em destaque
+| Área | Tecnologias e Ferramentas |
+| :--- | :--- |
+| **Linguagens** | Python, Java, C, JavaScript |
+| **IA & Automação** | APIs de LLMs, Agentes de IA *(em estudo)*, Script Bash |
+| **Sistemas & Infra** | Linux, Windows, Administração de Sistemas |
+| **Segurança** | Fundamentos de Redes, Cibersegurança, Análise SOC *(em estudo)* |
+| **Web & Dados** | HTML, CSS, SQL |
+| **Ferramentas** | Git, GitHub, Docker *(em estudo)* |
 
-### Linux Backup Script
+---
 
-Script de automação desenvolvido em Bash para realizar backups em ambientes Linux.
+### 📌 Projetos em Destaque
 
-**Objetivos do projeto:**
-- Automatizar tarefas de backup.
-- Praticar programação Shell Script.
-- Trabalhar com comandos e diretórios Linux.
-- Desenvolver conhecimentos em administração de sistemas.
+#### 1. 🐧 Script de Backup Automatizado no Linux
+Script desenvolvido em Bash para automatizar rotinas de backup e gerenciamento de arquivos em ambientes Linux.
+* **Objetivos:** Automatizar tarefas de backup, praticar Shell Script e consolidar comandos de administração de sistemas.
+* **Repositório:** [Acessar projeto](https://github.com) *(substitua pelo link direto do repositório)*
 
-🔗 [Acessar repositório](https://github.com/DaviCadriolando/linux-backup-script)
+#### 2. 🤖 [Em Breve] Agente de IA / Automação em Python
+Espaço reservado para meu primeiro projeto prático da trilha de Engenharia de IA, integrando Python e APIs de modelos de linguagem para automação de tarefas e análise de dados.
 
-## Objetivos profissionais
+---
 
-Busco desenvolver minhas habilidades em tecnologia, aprofundando conhecimentos em programação, infraestrutura, automação e cibersegurança.
+### 🎯 Objetivos Profissionais
 
-Tenho interesse em oportunidades de estágio e trabalho nas áreas de:
+Busco oportunidades de **estágio ou posição júnior** na área de tecnologia onde eu possa aplicar e expandir meus conhecimentos em:
+* Desenvolvimento de Software (Python / Back-end)
+* Engenharia de Inteligência Artificial e Automação
+* Cibersegurança (SOC / Infraestrutura) e Administração Linux
 
-- Desenvolvimento de software.
-- Suporte técnico e infraestrutura.
-- Administração de sistemas Linux.
-- Cibersegurança.
+---
 
-## Contato
+### 📫 Contato
 
-- GitHub: [@DaviCadriolando](https://github.com/DaviCadriolando)
-- LinkedIn: [Davi Rodrigues](https://www.linkedin.com/in/davi-cariolano-86aa87287/)
+* **GitHub:** [@DaviCadriolando](https://github.com)
+* **LinkedIn:** [Davi Rodrigues](https://linkedin.com) *(adicione o link direto do seu perfil)*
 
 ---
 
